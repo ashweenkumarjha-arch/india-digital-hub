@@ -1,0 +1,9 @@
+INDIA DIGITAL HUB — QUICK START
+
+1) Open supabase-config.js and paste your Supabase Project URL and anon/public key.
+2) Follow README.txt to create the admin user and run supabase-setup.sql.
+3) In script.js, set your WhatsApp number and Telegram link.
+4) Deploy all files to Vercel.
+5) Visit /admin.html to log in and add your real products.
+
+Note: The admin page is included. The login is not active until Supabase setup is completed.

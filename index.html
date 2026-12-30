@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INDIA DIGITAL HUB — useful digital products, website templates, productivity tools and creative resources.">
+  <meta name="theme-color" content="#090711">
+  <title>INDIA DIGITAL HUB | Digital Products Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">✨ Launch offer: Explore useful digital products at affordable prices</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="India Digital Hub home">
+      <span class="brand-mark">I<span>✦</span></span>
+      <span>INDIA <b>DIGITAL HUB</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a href="admin.html">Admin Login</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping cart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL PRODUCTS • INSTANT ACCESS</div>
+        <h1>Your digital world.<br><span>One smart hub.</span></h1>
+        <p class="hero-text">Explore useful e-books, website templates, Excel tools and creative digital resources — all in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Explore products <span>↗</span></a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><i>A</i><i>D</i><i>+</i></div><span>Resources for learners, creators & businesses</span></div>
+      </div>
+      <div class="hero-art" aria-label="Digital product store illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="float-card card-top"><span class="mini-icon purple">⌘</span><div><b>Website templates</b><small>Ready to customize</small></div><span class="card-check">✓</span></div>
+        <div class="dashboard-card">
+          <div class="dash-top"><span class="dash-dot"></span><span class="dash-dot"></span><span class="dash-dot"></span><small>YOUR DIGITAL TOOLKIT</small></div>
+          <div class="dash-symbol">I<span>✦</span></div>
+          <div class="dash-line long"></div><div class="dash-line short"></div>
+          <div class="dash-grid"><i>HTML</i><i>CSS</i><i>JS</i></div>
+          <div class="dash-glow"></div>
+        </div>
+        <div class="float-card card-bottom"><span class="mini-icon pink">✳</span><div><b>Instant downloads</b><small>Simple & convenient</small></div></div>
+        <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>01</b><span>Curated digital products</span></div>
+      <div><b>02</b><span>Easy-to-use resources</span></div>
+      <div><b>03</b><span>Friendly customer support</span></div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>Find your next <span>digital upgrade.</span></h2><p>Find practical digital resources for learning, creating and growing.</p></div>
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"></div>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-category="all">All products</button>
+        <button class="filter-chip" data-category="website">Website templates</button>
+        <button class="filter-chip" data-category="excel">Excel tools</button>
+        <button class="filter-chip" data-category="design">Design packs</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="empty-state hidden" id="emptyState">No products found. Try another search.</p>
+    </section>
+
+    <section class="why-section" id="how">
+      <div class="section-wrap why-inner">
+        <div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Simple shopping. <span>Digital value.</span></h2><p class="muted">Browse, choose and request the digital product you need in a few simple steps.</p></div>
+        <div class="steps">
+          <article><span>01</span><div><h3>Choose a product</h3><p>Explore the collection and open a product to see its details.</p></div></article>
+          <article><span>02</span><div><h3>Send your order</h3><p>Add products to your cart and send your order request through WhatsApp.</p></div></article>
+          <article><span>03</span><div><h3>Get your files</h3><p>After payment is confirmed, the store owner shares the product files and usage instructions.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section section-wrap" id="contact">
+      <div class="cta-card"><div class="cta-orb"></div><div class="eyebrow">HAVE A QUESTION?</div><h2>Let's make something <span>useful.</span></h2><p>Need help choosing a product or have a question? Contact our support team.</p><div class="cta-actions"><a class="btn btn-primary" id="contactWhatsapp" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a><a class="btn btn-ghost" id="telegramLink" href="#" target="_blank" rel="noopener">Join Telegram</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home"><span class="brand-mark">I<span>✦</span></span><span>INDIA <b>DIGITAL HUB</b></span></a>
+    <p>Digital resources for your next big idea.</p>
+    <small>© <span id="year"></span> INDIA DIGITAL HUB. All rights reserved.</small>
+  </footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><div class="eyebrow">YOUR SELECTION</div><h3>Your cart</h3></div><button class="icon-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="total-row"><span>Total</span><b id="cartTotal">₹0</b></div><button class="btn btn-primary full-btn" id="checkoutBtn">Order on WhatsApp ↗</button><small>Order request only. Payment and file delivery are confirmed manually by the store owner.</small></div>
+  </aside>
+
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="icon-button modal-close" id="closeModal" aria-label="Close details">×</button>
+    <div class="modal-visual" id="modalVisual"></div>
+    <div class="modal-content"><div class="eyebrow" id="modalCategory"></div><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-bottom"><strong id="modalPrice"></strong><button class="btn btn-primary" id="modalAdd">Add to cart +</button></div><a class="demo-link" id="modalDemo" href="#" target="_blank" rel="noopener">Open live demo ↗</a></div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

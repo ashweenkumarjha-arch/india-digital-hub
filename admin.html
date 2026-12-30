@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090711"><title>Admin Login | INDIA DIGITAL HUB</title><link rel="stylesheet" href="style.css">
+<style>
+.admin-page{min-height:100vh;padding:35px 20px 70px}.admin-wrap{max-width:1050px;margin:35px auto}.admin-panel{background:#13101e;border:1px solid #493366;border-radius:18px;padding:25px;box-shadow:0 20px 70px #0006}.login-box{max-width:420px;margin:70px auto}.admin-title{font:700 30px "Space Grotesk";margin:10px 0}.admin-sub{color:#aaa2b8;font-size:13px;line-height:1.7}.admin-form{display:grid;gap:13px;margin-top:25px}.admin-form label{font-size:12px;color:#d5cce4}.admin-form input,.admin-form select,.admin-form textarea{width:100%;margin-top:7px;padding:12px;background:#0d0b15;border:1px solid #403250;border-radius:9px;color:#fff;outline:none}.admin-form textarea{min-height:85px;resize:vertical}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.admin-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}.admin-table-wrap{overflow:auto;margin-top:20px}.admin-table{width:100%;border-collapse:collapse;font-size:12px;min-width:650px}.admin-table th,.admin-table td{text-align:left;padding:13px;border-bottom:1px solid #30263d}.admin-table th{color:#bd9aff}.admin-table td{color:#d9d2e4}.admin-actions{display:flex;gap:7px}.danger{background:#4a1d35;border:1px solid #81365c;color:#ffd9e9}.status-pill{font-size:10px;border-radius:20px;padding:5px 8px;background:#33254a;color:#d8c4ff}.notice{padding:12px 14px;background:#211a30;border:1px solid #5a427a;border-radius:9px;color:#cdb9ee;font-size:12px;line-height:1.6;margin:15px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px}.stat{padding:16px;border:1px solid #3d304e;border-radius:12px;background:#191525}.stat small{color:#aaa;font-size:11px}.stat b{display:block;font:700 24px "Space Grotesk";margin-top:7px}.hidden{display:none!important}@media(max-width:650px){.admin-grid,.stats{grid-template-columns:1fr}.admin-panel{padding:17px}.admin-wrap{margin:15px auto}.login-box{margin:35px auto}}
+</style></head>
+<body><div class="announcement">PRIVATE AREA • STORE ADMINISTRATION</div>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">I<span>✦</span></span><span>INDIA <b>DIGITAL HUB</b></span></a><a class="btn btn-ghost" href="index.html">← Back to Store</a></header>
+<main class="admin-page"><div class="admin-wrap">
+<section class="admin-panel login-box" id="loginPanel"><div class="eyebrow">ADMIN ACCESS</div><h1 class="admin-title">Welcome back.</h1><p class="admin-sub">Sign in with the admin email and password created in your Supabase project.</p>
+<div class="notice">Admin access is protected by Supabase Authentication and database security policies. Do not share your admin password.</div>
+<form class="admin-form" id="loginForm"><label>Email<input id="loginEmail" type="email" required autocomplete="username" placeholder="admin@example.com"></label><label>Password<input id="loginPassword" type="password" required autocomplete="current-password" placeholder="Your password"></label><button class="btn btn-primary" type="submit">Login to dashboard →</button></form><p id="loginMessage" class="admin-sub" role="status"></p></section>
+<section id="dashboard" class="hidden">
+<div class="admin-toolbar"><div><div class="eyebrow">STORE CONTROL CENTER</div><h1 class="admin-title">Admin Dashboard</h1><p class="admin-sub" id="adminEmail"></p></div><button class="btn btn-ghost" id="logoutBtn">Logout ↗</button></div>
+<div class="stats"><div class="stat"><small>Products</small><b id="productCount">0</b></div><div class="stat"><small>Total orders</small><b id="orderCount">0</b></div><div class="stat"><small>New orders</small><b id="newOrderCount">0</b></div></div>
+<div class="admin-grid">
+<section class="admin-panel"><div class="eyebrow">CATALOGUE</div><h2 class="admin-title" style="font-size:22px">Add / Edit Product</h2>
+<form class="admin-form" id="productForm">
+<input type="hidden" id="productId">
+<label>Product name<input id="pName" required maxlength="90" placeholder="e.g. Portfolio Website Template"></label>
+<label>Category<select id="pCategory"><option value="website">Website template</option><option value="excel">Excel tool</option><option value="design">Design pack</option></select></label>
+<label>Price (INR)<input id="pPrice" type="number" min="0" step="1" required placeholder="299"></label>
+<label>Icon / short symbol<input id="pIcon" maxlength="8" value="✦"></label>
+<label>Description<textarea id="pDescription" required maxlength="500" placeholder="Describe what the customer receives..."></textarea></label>
+<label>Live demo URL (optional)<input id="pDemo" type="url" placeholder="https://..."></label>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-primary" type="submit" id="saveProductBtn">Save product</button><button class="btn btn-ghost" type="button" id="resetProductBtn">Clear</button></div>
+</form><p id="productMessage" class="admin-sub" role="status"></p></section>
+<section class="admin-panel"><div class="eyebrow">ORDER MANAGEMENT</div><h2 class="admin-title" style="font-size:22px">Recent Orders</h2><p class="admin-sub">Orders saved when customers submit an order request from the store. Payment still needs to be confirmed separately.</p><div id="ordersList" class="admin-table-wrap"></div></section>
+</div>
+<section class="admin-panel" style="margin-top:18px"><div class="eyebrow">PRODUCT CATALOGUE</div><h2 class="admin-title" style="font-size:22px">Manage Products</h2><div id="productsTable" class="admin-table-wrap"></div></section>
+</section></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="admin.js"></script></body></html>
